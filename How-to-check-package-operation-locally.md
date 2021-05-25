@@ -3,6 +3,8 @@
 * react-dnd-treeview
 * myapp
 
+## Commands
+
 ```
 $ cd react-dnd-treeview
 $ npm link && npm link ../myapp/node_modules/react
