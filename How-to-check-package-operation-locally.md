@@ -7,7 +7,7 @@
 
 ```
 $ cd react-dnd-treeview
-$ npm link && npm link ../myapp/node_modules/react
+$ npm link && npm link --legacy-peer-deps ../myapp/node_modules/react
 $ cd ../myapp
 $ npm link @minoru/react-dnd-treeview
 ```
